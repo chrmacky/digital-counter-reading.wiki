@@ -1,0 +1,7 @@
+Willkommen beim Wiki für die App ## Zählerstände ##
+
+Dieses Wiki soll für die Dokumentation genutzt werden.
+
+
+Welcome to the digital-counter-reading wiki!
+
